@@ -1,0 +1,8 @@
+# TODO(member-2): define frontend and backend services.
+# Acceptance criteria:
+# - frontend publishes port 3000
+# - backend publishes port 5000
+# - both images build from their own folders
+# - frontend can reach backend
+# - optional: add healthchecks and an nginx reverse proxy
+services: {}

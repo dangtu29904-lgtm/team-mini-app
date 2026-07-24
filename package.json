@@ -1,0 +1,16 @@
+{
+  "name": "team-mini-app-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter repository for the teamwork DevOps/Fullstack exercise",
+  "scripts": {
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run start --prefix frontend",
+    "start:backend": "npm run start --prefix backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

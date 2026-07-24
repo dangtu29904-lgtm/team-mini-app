@@ -1,0 +1,34 @@
+TEAMWORK DEVOPS SUMMARY
+
+1. Tên nhóm
+TODO
+
+2. Thành viên và vai trò
+- PM: TODO
+- Thành viên 1 — Frontend: TODO
+- Thành viên 2 — Backend + Docker/Deploy: TODO
+- Thành viên 3 — CI/CD: TODO
+
+3. Tên và link repository
+TODO
+
+4. Từng người đã làm phần nào
+TODO
+
+5. Nhóm đã tạo branch, Pull Request và merge như thế nào
+TODO
+
+6. Workflow GitHub Actions thực hiện những bước nào
+TODO
+
+7. Cách deploy lên server
+TODO
+
+8. Các lệnh đã dùng để kiểm tra hệ thống
+TODO
+
+9. Lỗi nhóm đã gặp
+TODO
+
+10. Cách nhóm xử lý lỗi
+TODO
