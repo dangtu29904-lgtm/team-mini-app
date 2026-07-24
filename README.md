@@ -23,7 +23,7 @@
 
 ## Phân công
 
-### Thành viên 1 — Frontend
+### Thành viên 1 — Frontend + Backend
 
 Branch: `feature/frontend`
 
@@ -40,8 +40,6 @@ Yêu cầu:
 - Gọi backend để hiển thị thời gian server, trạng thái app và số lượng thành viên.
 - Có trạng thái loading và thông báo lỗi cơ bản.
 
-### Thành viên 2 — Backend + Docker/Deploy
-
 Branches: `feature/api`, sau khi merge tiếp tục `feature/docker`
 
 Phạm vi chính:
@@ -57,6 +55,8 @@ Yêu cầu backend:
 - `GET /api/info`
 - `GET /api/members`
 - `GET /health`
+
+### Thành viên 2 — Docker/Deploy
 
 Yêu cầu Docker:
 
