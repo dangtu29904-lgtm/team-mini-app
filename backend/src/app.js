@@ -1,20 +1,38 @@
 const express = require("express");
+const cors = require("cors");
 
 const app = express();
 
+
+app.use(cors());
 app.use(express.json());
 
-// Starter-only endpoint so the team can confirm Express starts.
-// TODO(member-2): remove this endpoint after implementing the required routes.
-app.get("/starter", (_request, response) => {
-  response.json({
-    message: "Express starter is running",
-    nextStep: "Implement the required API routes",
+
+app.get("/", (req, res) => {
+  res.send("Welcome to Team Mini App API!");
+});
+
+
+app.get("/api/info", (req, res) => {
+  res.json({
+    serverTime: new Date().toLocaleString(),
+    status: "OK",
+    memberCount: 3,
   });
 });
 
-// TODO(member-2): configure CORS.
-// TODO(member-2): mount route modules.
-// TODO(member-2): add not-found and error-handling middleware.
+
+app.get("/api/members", (req, res) => {
+  res.json([
+    { id: 1, name: "Lê Tiến Dũng", role: "Thành viên 1" },
+    { id: 2, name: "Thành viên 2", role: "Thành viên 2" },
+    { id: 3, name: "Thành viên 3", role: "Thành viên 3" },
+  ]);
+});
+
+
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "Healthy", uptime: process.uptime() });
+});
 
 module.exports = app;
