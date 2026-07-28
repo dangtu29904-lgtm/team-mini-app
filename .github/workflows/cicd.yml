@@ -72,4 +72,3 @@ jobs:
             echo "Check containers..."
             docker compose ps
 
-            echo "Deployment completed."
