@@ -5,27 +5,36 @@ TODO
 
 2. Thành viên và vai trò
 - PM: TODO
-- Thành viên 1 — Frontend: TODO
+- Thành viên 1 — Frontend: LÊ TIẾN DŨNG
 - Thành viên 2 — Backend + Docker/Deploy: TODO
 - Thành viên 3 — CI/CD: TODO
 
 3. Tên và link repository
-TODO
+-https://github.com/dangtu29904-lgtm/team-mini-app
 
 4. Từng người đã làm phần nào
-TODO
+Lê Tiến Dũng: Thực hiện xây dựng giao diện Frontend (Next.js), xây dựng API Backend (Express.js), đóng gói ứng dụng với Docker / Docker Compose và cấu hình GitHub Actions (CI/CD).
 
 5. Nhóm đã tạo branch, Pull Request và merge như thế nào
-TODO
+- Các nhánh đã tạo: feature/frontend, feature/api, feature/docker.
+- Đã tạo các Pull Request tương ứng từ từng nhánh tính năng vào nhánh main và hoàn tất merge.
 
 6. Workflow GitHub Actions thực hiện những bước nào
-TODO
-
+- Checkout nguồn code từ repository.
+- Thiết lập môi trường Node.js 18.
+- Cài đặt dependencies và kiểm tra build cho thư mục backend.
+- Cài đặt dependencies và kiểm tra build Next.js cho thư mục frontend.
+- Tự động chạy build kiểm thử Docker Compose image.
 7. Cách deploy lên server
-TODO
+- Clone repository về server.
+- Tạo file môi trường .env (nếu có).
+- Chạy lệnh: docker compose up -d --build
 
 8. Các lệnh đã dùng để kiểm tra hệ thống
-TODO
+- git status, git checkout -b <branch-name>, git push origin <branch-name>
+- npm run dev, npm run build
+- docker compose up --build
+- docker compose ps
 
 9. Lỗi nhóm đã gặp
 TODO

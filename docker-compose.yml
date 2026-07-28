@@ -1,8 +1,24 @@
-# TODO(member-2): define frontend and backend services.
-# Acceptance criteria:
-# - frontend publishes port 3000
-# - backend publishes port 5000
-# - both images build from their own folders
-# - frontend can reach backend
-# - optional: add healthchecks and an nginx reverse proxy
-services: {}
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+    restart: always
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:5000
+    depends_on:
+      - backend
+    restart: always
