@@ -26,20 +26,20 @@ jobs:
           password: ${{ secrets.DOCKER_PASSWORD }}
           
       # 1/ Backend Image
-      - name: Build And Push Backend Image (Java Spring Boot)
+      - name: Build And Push Backend Image 
         uses: docker/build-push-action@v5
         with:
-          context: ./jobportal
-          file: ./jobportal/Dockerfile
+          context: ./backend
+          file: ./backend/Dockerfile
           push: ${{ github.event_name == 'push' }}
           tags: ${{ secrets.DOCKER_USERNAME }}/backend:latest
 
       # 2/ Frontend Image
-      - name: Build And Push Frontend Image (Reactjs)
+      - name: Build And Push Frontend Image
         uses: docker/build-push-action@v5
         with:
-          context: ./react-social
-          file: ./react-social/Dockerfile
+          context: ./frontend
+          file: ./frontend/Dockerfile
           push: ${{ github.event_name == 'push' }}
           tags: ${{ secrets.DOCKER_USERNAME }}/frontend:latest
 
