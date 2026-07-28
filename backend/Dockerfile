@@ -1,2 +1,11 @@
-# TODO(member-2): write a production Dockerfile for the Express.js backend.
-# Required exposed/runtime port: 5000.
+FROM node:18-alpine
+
+WORKDIR /app
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+
+EXPOSE 5000
+CMD ["npm", "start"]
