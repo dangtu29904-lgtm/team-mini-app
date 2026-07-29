@@ -1,14 +1,13 @@
-## BUILD STAGE
-FROM node:20-alpine as build
-WORKDIR /app
-COPY package*.json ./
-RUN npm ci
+FROM node:22-alpine
 
-## RUN STAGE 
-FROM node:20-alpine
 WORKDIR /app
-COPY --from=build /app/node_modules ./node_modules 
+
+COPY package*.json ./
+
+RUN npm install
+
 COPY . .
-ENV NODE_ENV=production
-EXPOSE 5000
-CMD ["node", "src/server.js"]
+
+EXPOSE 5080
+
+CMD ["npm". "start"]
